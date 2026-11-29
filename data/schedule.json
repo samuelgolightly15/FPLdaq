@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28T17:44:00Z",
+ "fetched": "2026-11-29T20:56:00Z",
  "events": [
   {
    "id": 1,
@@ -82,8 +82,8 @@
    "id": 12,
    "deadline": "2026-11-27T18:30:00Z",
    "finished": false,
-   "average": 3,
-   "highest": 67
+   "average": 11,
+   "highest": 102
   },
   {
    "id": 13,
@@ -1179,55 +1179,55 @@
    "kickoff": "2026-11-28T17:30:00Z",
    "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 114,
    "event": 12,
    "kickoff": "2026-11-29T12:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 112,
    "event": 12,
    "kickoff": "2026-11-29T14:05:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 113,
    "event": 12,
    "kickoff": "2026-11-29T14:05:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 115,
    "event": 12,
    "kickoff": "2026-11-29T14:05:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 120,
    "event": 12,
    "kickoff": "2026-11-29T14:05:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 111,
    "event": 12,
    "kickoff": "2026-11-29T16:30:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 125,
