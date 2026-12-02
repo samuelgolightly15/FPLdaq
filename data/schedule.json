@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T02:43:00Z",
+ "fetched": "2026-12-02T16:02:00Z",
  "events": [
   {
    "id": 1,
@@ -90,7 +90,7 @@
    "deadline": "2026-12-01T18:30:00Z",
    "finished": false,
    "average": 0,
-   "highest": null
+   "highest": 55
   },
   {
    "id": 14,
@@ -1233,9 +1233,9 @@
    "id": 125,
    "event": 13,
    "kickoff": "2026-12-01T20:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 124,
