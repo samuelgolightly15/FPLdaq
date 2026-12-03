@@ -1393,6 +1393,13 @@
    "pos": 2,
    "team": 11
   },
+  "232356": {
+   "full": "Jenson Jones",
+   "id": 677,
+   "name": "Jones",
+   "pos": 2,
+   "team": 20
+  },
   "232413": {
    "full": "Eberechi Eze",
    "id": 14,
@@ -3737,6 +3744,13 @@
    "name": "Mateo Joseph",
    "pos": 4,
    "team": 13
+  },
+  "565410": {
+   "full": "George Pickford",
+   "id": 676,
+   "name": "G. Pickford",
+   "pos": 1,
+   "team": 9
   },
   "566213": {
    "full": "Stephen Mfuni",
