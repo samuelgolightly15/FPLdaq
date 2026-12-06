@@ -2275,6 +2275,13 @@
    "pos": 2,
    "team": 1
   },
+  "462491": {
+   "full": "Luke Chambers",
+   "id": 678,
+   "name": "Chambers",
+   "pos": 2,
+   "team": 14
+  },
   "462635": {
    "full": "Joe Gelhardt",
    "id": 340,
@@ -4017,6 +4024,13 @@
    "name": "Furo",
    "pos": 4,
    "team": 4
+  },
+  "595085": {
+   "full": "Grady McDonnell",
+   "id": 679,
+   "name": "McDonnell",
+   "pos": 3,
+   "team": 18
   },
   "595480": {
    "full": "Floyd Samba",
