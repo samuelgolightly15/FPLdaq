@@ -4361,6 +4361,13 @@
    "pos": 4,
    "team": 7
   },
+  "628799": {
+   "full": "Dan Casey",
+   "id": 680,
+   "name": "Casey",
+   "pos": 3,
+   "team": 10
+  },
   "629068": {
    "full": "Braiden Graham",
    "id": 654,
@@ -4613,12 +4620,26 @@
    "pos": 3,
    "team": 5
   },
+  "718875": {
+   "full": "Talla Ndiaye",
+   "id": 682,
+   "name": "Ndiaye",
+   "pos": 2,
+   "team": 14
+  },
   "72147": {
    "full": "Marco Bizot",
    "id": 29,
    "name": "M.Bizot",
    "pos": 1,
    "team": 2
+  },
+  "749271": {
+   "full": "Afner Bernardinho Cá",
+   "id": 681,
+   "name": "Bernardinho Cá",
+   "pos": 4,
+   "team": 17
   },
   "75115": {
    "full": "Callum Wilson",
