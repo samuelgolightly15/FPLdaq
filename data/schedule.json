@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T07:56:00Z",
+ "fetched": "2026-12-14T11:03:00Z",
  "events": [
   {
    "id": 1,
@@ -103,8 +103,8 @@
    "id": 15,
    "deadline": "2026-12-12T13:30:00Z",
    "finished": false,
-   "average": 23,
-   "highest": 102
+   "average": 50,
+   "highest": 140
   },
   {
    "id": 16,
@@ -1425,41 +1425,41 @@
    "id": 141,
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 142,
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 150,
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 143,
    "event": 15,
    "kickoff": "2026-12-13T16:30:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 144,
    "event": 15,
    "kickoff": "2026-12-13T19:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 146,
