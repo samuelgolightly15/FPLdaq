@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T08:35:00Z",
+ "fetched": "2026-12-16T15:15:00Z",
  "events": [
   {
    "id": 1,
@@ -102,8 +102,8 @@
   {
    "id": 15,
    "deadline": "2026-12-12T13:30:00Z",
-   "finished": false,
-   "average": 52,
+   "finished": true,
+   "average": 55,
    "highest": 145
   },
   {
@@ -1394,7 +1394,7 @@
    "event": 15,
    "kickoff": "2026-12-12T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1402,7 +1402,7 @@
    "event": 15,
    "kickoff": "2026-12-12T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1410,7 +1410,7 @@
    "event": 15,
    "kickoff": "2026-12-12T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1418,7 +1418,7 @@
    "event": 15,
    "kickoff": "2026-12-12T17:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1426,7 +1426,7 @@
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1434,7 +1434,7 @@
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1442,7 +1442,7 @@
    "event": 15,
    "kickoff": "2026-12-13T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1450,7 +1450,7 @@
    "event": 15,
    "kickoff": "2026-12-13T16:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1458,7 +1458,7 @@
    "event": 15,
    "kickoff": "2026-12-13T19:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1466,7 +1466,7 @@
    "event": 15,
    "kickoff": "2026-12-14T20:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
