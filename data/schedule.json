@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T16:39:00Z",
+ "fetched": "2026-12-19T15:36:00Z",
  "events": [
   {
    "id": 1,
@@ -1473,15 +1473,15 @@
    "id": 153,
    "event": 16,
    "kickoff": "2026-12-19T12:30:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": 152,
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
    "confirmed": false
   },
@@ -1489,7 +1489,7 @@
    "id": 156,
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
    "confirmed": false
   },
@@ -1497,7 +1497,7 @@
    "id": 158,
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
-   "started": false,
+   "started": true,
    "finished": false,
    "confirmed": false
   },
