@@ -3815,6 +3815,13 @@
    "pos": 2,
    "team": 8
   },
+  "570929": {
+   "full": "Jack Whittaker",
+   "id": 685,
+   "name": "Whittaker",
+   "pos": 3,
+   "team": 20
+  },
   "571380": {
    "full": "Luka Lynch",
    "id": 607,
@@ -4129,6 +4136,13 @@
    "name": "Jacquet",
    "pos": 2,
    "team": 14
+  },
+  "606713": {
+   "full": "Reece Munro",
+   "id": 684,
+   "name": "Munro",
+   "pos": 2,
+   "team": 16
   },
   "606745": {
    "full": "Ayden Heaven",
@@ -4612,6 +4626,13 @@
    "name": "Ahoka",
    "pos": 3,
    "team": 20
+  },
+  "697694": {
+   "full": "Lucca Benetton",
+   "id": 686,
+   "name": "Benetton",
+   "pos": 1,
+   "team": 8
   },
   "699989": {
    "full": "Djiamgone Jocelin Ta Bi",
