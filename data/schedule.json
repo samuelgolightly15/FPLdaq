@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T13:14:00Z",
+ "fetched": "2026-12-22T09:57:00Z",
  "events": [
   {
    "id": 1,
@@ -110,8 +110,8 @@
    "id": 16,
    "deadline": "2026-12-19T11:00:00Z",
    "finished": false,
-   "average": 62,
-   "highest": 151
+   "average": 65,
+   "highest": 155
   },
   {
    "id": 17,
@@ -1474,7 +1474,7 @@
    "event": 16,
    "kickoff": "2026-12-19T12:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1482,7 +1482,7 @@
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1490,7 +1490,7 @@
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1498,7 +1498,7 @@
    "event": 16,
    "kickoff": "2026-12-19T15:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1506,7 +1506,7 @@
    "event": 16,
    "kickoff": "2026-12-19T17:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1514,7 +1514,7 @@
    "event": 16,
    "kickoff": "2026-12-20T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1522,7 +1522,7 @@
    "event": 16,
    "kickoff": "2026-12-20T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1530,7 +1530,7 @@
    "event": 16,
    "kickoff": "2026-12-20T14:00:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1538,16 +1538,16 @@
    "event": 16,
    "kickoff": "2026-12-20T16:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
    "id": 155,
    "event": 16,
    "kickoff": "2026-12-21T20:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 161,
