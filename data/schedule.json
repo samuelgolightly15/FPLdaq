@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T09:57:00Z",
+ "fetched": "2026-12-23T09:14:00Z",
  "events": [
   {
    "id": 1,
@@ -109,8 +109,8 @@
   {
    "id": 16,
    "deadline": "2026-12-19T11:00:00Z",
-   "finished": false,
-   "average": 65,
+   "finished": true,
+   "average": 68,
    "highest": 155
   },
   {
@@ -164,28 +164,28 @@
   },
   {
    "id": 24,
-   "deadline": "2027-02-06T13:30:00Z",
+   "deadline": "2027-02-05T18:30:00Z",
    "finished": false,
    "average": 0,
    "highest": null
   },
   {
    "id": 25,
-   "deadline": "2027-02-10T18:30:00Z",
+   "deadline": "2027-02-09T18:00:00Z",
    "finished": false,
    "average": 0,
    "highest": null
   },
   {
    "id": 26,
-   "deadline": "2027-02-20T13:30:00Z",
+   "deadline": "2027-02-20T11:00:00Z",
    "finished": false,
    "average": 0,
    "highest": null
   },
   {
    "id": 27,
-   "deadline": "2027-02-27T13:30:00Z",
+   "deadline": "2027-02-26T18:30:00Z",
    "finished": false,
    "average": 0,
    "highest": null
@@ -2110,9 +2110,17 @@
    "confirmed": false
   },
   {
-   "id": 231,
+   "id": 237,
    "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
+   "kickoff": "2027-02-05T20:00:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 236,
+   "event": 24,
+   "kickoff": "2027-02-06T12:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2127,46 +2135,6 @@
   },
   {
    "id": 233,
-   "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 234,
-   "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 235,
-   "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 236,
-   "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 237,
-   "event": 24,
-   "kickoff": "2027-02-06T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 238,
    "event": 24,
    "kickoff": "2027-02-06T15:00:00Z",
    "started": false,
@@ -2190,17 +2158,41 @@
    "confirmed": false
   },
   {
-   "id": 241,
-   "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "id": 238,
+   "event": 24,
+   "kickoff": "2027-02-06T17:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
   },
   {
-   "id": 242,
+   "id": 234,
+   "event": 24,
+   "kickoff": "2027-02-07T14:00:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 235,
+   "event": 24,
+   "kickoff": "2027-02-07T14:00:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 231,
+   "event": 24,
+   "kickoff": "2027-02-07T16:30:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 241,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-09T19:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2208,23 +2200,7 @@
   {
    "id": 243,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 244,
-   "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 245,
-   "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-09T19:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2232,15 +2208,7 @@
   {
    "id": 246,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 247,
-   "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-09T19:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2248,7 +2216,31 @@
   {
    "id": 248,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-09T20:15:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 242,
+   "event": 25,
+   "kickoff": "2027-02-10T19:30:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 244,
+   "event": 25,
+   "kickoff": "2027-02-10T19:30:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 245,
+   "event": 25,
+   "kickoff": "2027-02-10T19:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2256,7 +2248,7 @@
   {
    "id": 249,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T19:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2264,7 +2256,15 @@
   {
    "id": 250,
    "event": 25,
-   "kickoff": "2027-02-10T20:00:00Z",
+   "kickoff": "2027-02-10T20:15:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 247,
+   "event": 25,
+   "kickoff": "2027-02-11T20:00:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2272,7 +2272,7 @@
   {
    "id": 251,
    "event": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
+   "kickoff": "2027-02-20T12:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2287,14 +2287,6 @@
   },
   {
    "id": 253,
-   "event": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 254,
    "event": 26,
    "kickoff": "2027-02-20T15:00:00Z",
    "started": false,
@@ -2318,7 +2310,7 @@
    "confirmed": false
   },
   {
-   "id": 257,
+   "id": 260,
    "event": 26,
    "kickoff": "2027-02-20T15:00:00Z",
    "started": false,
@@ -2328,7 +2320,15 @@
   {
    "id": 258,
    "event": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
+   "kickoff": "2027-02-20T17:30:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 257,
+   "event": 26,
+   "kickoff": "2027-02-21T14:00:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2336,23 +2336,31 @@
   {
    "id": 259,
    "event": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
+   "kickoff": "2027-02-21T16:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
   },
   {
-   "id": 260,
+   "id": 254,
    "event": 26,
-   "kickoff": "2027-02-20T15:00:00Z",
+   "kickoff": "2027-02-22T20:00:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
   },
   {
-   "id": 261,
+   "id": 265,
    "event": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
+   "kickoff": "2027-02-26T20:00:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 266,
+   "event": 27,
+   "kickoff": "2027-02-27T12:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
@@ -2382,31 +2390,7 @@
    "confirmed": false
   },
   {
-   "id": 265,
-   "event": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 266,
-   "event": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
    "id": 267,
-   "event": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
-  },
-  {
-   "id": 268,
    "event": 27,
    "kickoff": "2027-02-27T15:00:00Z",
    "started": false,
@@ -2424,7 +2408,23 @@
   {
    "id": 270,
    "event": 27,
-   "kickoff": "2027-02-27T15:00:00Z",
+   "kickoff": "2027-02-27T17:30:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 261,
+   "event": 27,
+   "kickoff": "2027-02-28T14:00:00Z",
+   "started": false,
+   "finished": false,
+   "confirmed": false
+  },
+  {
+   "id": 268,
+   "event": 27,
+   "kickoff": "2027-02-28T16:30:00Z",
    "started": false,
    "finished": false,
    "confirmed": false
