@@ -2912,6 +2912,13 @@
    "pos": 1,
    "team": 11
   },
+  "496177": {
+   "full": "Jacob Knightbridge",
+   "id": 689,
+   "name": "Knightbridge",
+   "pos": 1,
+   "team": 19
+  },
   "496181": {
    "full": "Brooke Norton-Cuffy",
    "id": 638,
@@ -4424,6 +4431,13 @@
    "pos": 4,
    "team": 10
   },
+  "632460": {
+   "full": "Callum Mills",
+   "id": 687,
+   "name": "Mills",
+   "pos": 3,
+   "team": 13
+  },
   "632794": {
    "full": "Aladji Bamba",
    "id": 559,
@@ -4605,6 +4619,13 @@
    "name": "Drakes-Thomas",
    "pos": 3,
    "team": 8
+  },
+  "677945": {
+   "full": "Will Wright",
+   "id": 688,
+   "name": "Wright",
+   "pos": 4,
+   "team": 14
   },
   "684268": {
    "full": "George Shepherd",
