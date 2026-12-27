@@ -4487,6 +4487,13 @@
    "pos": 2,
    "team": 19
   },
+  "643426": {
+   "full": "Dean Benamar",
+   "id": 691,
+   "name": "Benamar",
+   "pos": 2,
+   "team": 8
+  },
   "643970": {
    "full": "Jayden Lienou",
    "id": 603,
@@ -4591,6 +4598,13 @@
    "name": "Miley",
    "pos": 3,
    "team": 17
+  },
+  "666276": {
+   "full": "Reggie Watson",
+   "id": 690,
+   "name": "Watson",
+   "pos": 3,
+   "team": 6
   },
   "67089": {
    "full": "Martin Dubravka",
