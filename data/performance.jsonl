@@ -288,3 +288,4 @@
 {"t":"2026-12-27T15:43:00Z","event":17,"index":52.606,"model":51,"by_pos":{"1":5.649,"2":16.566,"3":11.138,"4":19.253},"played":0.7025,"capital":99.2751,"average":42,"confirmed":false}
 {"t":"2026-12-27T20:11:00Z","event":17,"index":57.419,"model":53,"by_pos":{"1":6.542,"2":17.46,"3":14.048,"4":19.369},"played":0.8678,"capital":99.2751,"average":42,"confirmed":false}
 {"t":"2026-12-28T00:01:00Z","event":17,"index":59.843,"model":55,"by_pos":{"1":6.97,"2":17.893,"3":14.976,"4":20.004},"played":0.8727,"capital":99.2751,"average":57,"confirmed":false}
+{"t":"2026-12-29T22:21:00Z","event":18,"index":17.918,"model":16,"by_pos":{"1":2.198,"2":7.383,"3":4.251,"4":4.086},"played":0.3512,"capital":99.4231,"average":null,"confirmed":false}
