@@ -3969,6 +3969,13 @@
    "pos": 2,
    "team": 2
   },
+  "578589": {
+   "full": "Ben Kindon",
+   "id": 694,
+   "name": "Kindon",
+   "pos": 2,
+   "team": 20
+  },
   "586268": {
    "full": "Armin Pecsi",
    "id": 353,
@@ -4221,6 +4228,13 @@
    "pos": 2,
    "team": 5
   },
+  "610820": {
+   "full": "Felix Scott",
+   "id": 695,
+   "name": "Scott",
+   "pos": 3,
+   "team": 20
+  },
   "611665": {
    "full": "Bazoumana Touré",
    "id": 461,
@@ -4416,6 +4430,13 @@
    "name": "Proctor",
    "pos": 3,
    "team": 20
+  },
+  "630811": {
+   "full": "Chizaram Ezenwata",
+   "id": 693,
+   "name": "Ezenwata",
+   "pos": 4,
+   "team": 6
   },
   "631000": {
    "full": "Robinio Vaz",
