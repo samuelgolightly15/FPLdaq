@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T10:28:00Z",
+ "fetched": "2026-12-31T11:44:00Z",
  "events": [
   {
    "id": 1,
@@ -124,8 +124,8 @@
    "id": 18,
    "deadline": "2026-12-29T18:00:00Z",
    "finished": false,
-   "average": 15,
-   "highest": 75
+   "average": 56,
+   "highest": 140
   },
   {
    "id": 19,
@@ -1634,7 +1634,7 @@
    "event": 18,
    "kickoff": "2026-12-29T19:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1642,7 +1642,7 @@
    "event": 18,
    "kickoff": "2026-12-29T19:30:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
@@ -1650,64 +1650,64 @@
    "event": 18,
    "kickoff": "2026-12-29T20:15:00Z",
    "started": true,
-   "finished": false,
+   "finished": true,
    "confirmed": true
   },
   {
    "id": 172,
    "event": 18,
    "kickoff": "2026-12-30T19:30:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 173,
    "event": 18,
    "kickoff": "2026-12-30T19:30:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 175,
    "event": 18,
    "kickoff": "2026-12-30T19:30:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 178,
    "event": 18,
    "kickoff": "2026-12-30T19:30:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 179,
    "event": 18,
    "kickoff": "2026-12-30T19:30:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 171,
    "event": 18,
    "kickoff": "2026-12-30T20:15:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 177,
    "event": 18,
    "kickoff": "2026-12-30T20:15:00Z",
-   "started": false,
-   "finished": false,
-   "confirmed": false
+   "started": true,
+   "finished": true,
+   "confirmed": true
   },
   {
    "id": 186,
