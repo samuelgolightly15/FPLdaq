@@ -295,3 +295,4 @@
 {"t":"2026-12-30T23:28:00Z","event":18,"index":59.491,"model":58,"by_pos":{"1":4.495,"2":12.151,"3":32.858,"4":9.987},"played":0.8617,"capital":99.4231,"average":54,"confirmed":false}
 {"t":"2026-12-31T03:49:00Z","event":18,"index":59.178,"model":57,"by_pos":{"1":4.495,"2":12.151,"3":32.545,"4":9.987},"played":0.8617,"capital":99.4231,"average":54,"confirmed":false}
 {"t":"2027-01-01T22:13:00Z","event":19,"index":5.838,"model":12,"by_pos":{"1":0.392,"2":1.147,"3":0.252,"4":4.047},"played":0.0836,"capital":99.6825,"average":null,"confirmed":false}
+{"t":"2027-01-02T02:44:00Z","event":19,"index":5.839,"model":12,"by_pos":{"1":0.392,"2":1.147,"3":0.253,"4":4.047},"played":0.0836,"capital":99.6825,"average":5,"confirmed":false}
